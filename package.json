@@ -1,0 +1,25 @@
+{
+  "name": "scim-proxy-sfmc",
+  "version": "1.0.0",
+  "description": "SCIM 2.0 proxy for Azure AD / Entra ID to SFMC",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "scim",
+    "azure-ad",
+    "entra-id",
+    "sfmc",
+    "provisioning"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.4.0",
+    "express": "^4.19.0",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1"
+  }
+}
